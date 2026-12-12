@@ -65,5 +65,14 @@ document.getElementById('input').value='';
 setTimeout(()=>add('Message received! Yeh abhi demo assistant hai. Real AI brain aur secure integrations next step mein connect karenge.',''),300);
 });
 </script>
+  
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
+
 </body>
 </html>
